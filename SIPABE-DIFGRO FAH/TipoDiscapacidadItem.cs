@@ -10,9 +10,10 @@ namespace SIPABE_DIFGRO_FAH
     {
         public string Clave { get; set; }
         public string Descripcion { get; set; }
+
         public override string ToString()
         {
-            return Descripcion;
+            return Descripcion; // Esto muestra la descripción en el ComboBox
         }
     }
 }

@@ -158,6 +158,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="AfrodescendienteItem.cs" />
     <Compile Include="BeneficiarioForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -172,6 +173,7 @@
     <Compile Include="Consultar1.Designer.cs">
       <DependentUpon>Consultar1.cs</DependentUpon>
     </Compile>
+    <Compile Include="DiscapacidadItem.cs" />
     <Compile Include="EstadoCivilItem.cs" />
     <Compile Include="FormAgregarApoyoBeneficiario.cs">
       <SubType>Form</SubType>
@@ -192,6 +194,7 @@
       <DependentUpon>FormMenuUsuarioEncontrado.cs</DependentUpon>
     </Compile>
     <Compile Include="IndigenaItem.cs" />
+    <Compile Include="MigranteItem.cs" />
     <Compile Include="Registrar.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -203,6 +206,7 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>SIPABE_DIF_GR0DataSet.xsd</DependentUpon>
     </Compile>
+    <Compile Include="TipoDiscapacidadItem.cs" />
     <Compile Include="UtilidadesQR.cs" />
     <Compile Include="MenuPrincipalForm.cs">
       <SubType>Form</SubType>
